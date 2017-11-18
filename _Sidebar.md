@@ -5,4 +5,5 @@
 #### [Evoltion](https://github.com/annumaheshwari/The-Expectation_Maximization_Algorithm/wiki/Evolution)
 #### [Algorithm](https://github.com/annumaheshwari/The-Expectation_Maximization_Algorithm/wiki/Algorithm)
 #### [Example](https://github.com/annumaheshwari/The-Expectation_Maximization_Algorithm/wiki/Example)
+#### [Apllications](https://github.com/annumaheshwari/The-Expectation_Maximization_Algorithm/wiki/Applications)
 #### [References](https://github.com/annumaheshwari/The-Expectation_Maximization_Algorithm/wiki/References)
