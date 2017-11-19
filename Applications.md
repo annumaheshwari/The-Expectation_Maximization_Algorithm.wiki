@@ -8,10 +8,10 @@ Since the seminal work done by several different researchers Arthur Dempster, Na
 * In the domain of signal processing, EM algorithm is most frequently used in tomographic image reconstruction [7,8].
 * Most cited application is training of Hidden Markov Models for speech recognition [9].
 * Active Noise Cancellation(ANC)
-* Spread Spectrum Multi-user Communication(SSMA)
 * ARMA (Auto Regressive Moving Average Modelling [10]
-* Image modelling, reconstruction and processing [11,12]
+* Image modelling, reconstruction and processing [11]
+* Spread Spectrum Multi-user Communication(SSMA)[12]
 * Pattern recognition and neural network training [13]
 * Many other signal processing and engineering applications include: spectroscopy [14], signal and sequence detection, time delay estimation[15] etc.
 * EM algorithm also related in information theory applications to compute channel capacity and the rate distortion functions [17]
-
+* Image modelling, reconstruction and processing [20]![Image_reconstruction](http://spjaiswal.student.ust.hk/image_reconstruction.html)
