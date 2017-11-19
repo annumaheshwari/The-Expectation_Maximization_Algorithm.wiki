@@ -19,11 +19,11 @@ Figure 1 shows an overview of Expectation Maximization (EM) algorithm. After ini
 The Expectation maximization algorithm find the MLE (Maximum Likelihood Estimation) by iteratively applying these two steps:
 1. <B>Expectation Step(E-step):</B> This step calculates the expected value of the log likelihood function with respect to the conditional distribution of Z given X under the current estimation of parameters θ<sup>(t)</sup>:
 
-> ###  Q(θ|θ<sup>(t)</sup>)=E<sub>(Z|X,θ<sup>t</sup>)</sub>logLF(θ;X,Z)                           ............(6)
+     > ###  Q(θ|θ<sup>(t)</sup>)=E<sub>(Z|X,θ<sup>t</sup>)</sub>logLF(θ;X,Z)                           ............(6)
 
 2. <B>Maximization Step(M-Step):</B> This step uses the data from the expectation step. This step finds the parameters that maximize the quantity calculated in E-Step:
 
-> ### θ<sup>(t+1)</sup>=argmax<sub>θ</sub>Q(θ|θ<sup>t</sup>)                                     .............(7)        
+     > ### θ<sup>(t+1)</sup>=argmax<sub>θ</sub>Q(θ|θ<sup>t</sup>)                                     ..........(7)        
 
 where “argmax” means “the value that maximizes the function”. The models to which expectation maximization algorithm is applied, use Z as a missing variable having membership within one of the following set of groups:
 * The observed data points X may be discrete (countable or finite set) or continuous (uncountable or infinite set). A vector is associated with each of data point.
