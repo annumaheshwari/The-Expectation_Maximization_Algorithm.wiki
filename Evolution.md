@@ -11,8 +11,6 @@ In the domain of signal processing, a very common task is to estimate the parame
 
 > ### P(X|θ)=∫P(X|Z,θ)P(Z|θ)dZ=LF[P(X|Z,θ)|θ]                                          ............(1)
 
-> ### e<sup>2</sup><sub>tot</sub> = &#8721;<sup><sup>n</sup></sup><sub><sub>i=1<>/sub></sub>(e<sup>2</sup>2</sup><sub>i</sub>)
-
 In the above equation (1) θ is a parameter of interest, and Z is unobserved or hidden variable. The integral symbol represents the summation symbol where Z is a discrete variable and the multiple integration symbol when Z is a continuous multidimensional variable.
 A way to estimate θ is by maximizing the log-likelihood function where the likelihood represents the probability distribution of the observed data X, given θ. The solution of the optimization problem can be formalized as given below:
 
