@@ -17,4 +17,4 @@ Here I am providing you all other related videos, books and some renowned publis
    * [Paper 4](http://ieeexplore.ieee.org/abstract/document/906424/)
    * [Paper 5](http://ieeexplore.ieee.org/abstract/document/5483238/)
 
-The interested readers are encouraged to examine the references for more details.
+<B>NOTE:</B>The interested readers are encouraged to examine the references for more details.
