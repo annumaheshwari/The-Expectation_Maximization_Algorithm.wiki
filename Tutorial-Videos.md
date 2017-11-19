@@ -1,5 +1,5 @@
 ## [MY You Tube Channel](https://www.youtube.com/watch?v=dagriATlWt0)
-Here I am providing you all other related videos on The Expectation Maximization Algorithm, which can be useful for you to have more grip on EM concepts:
+Here I am providing you all other related videos, books and some renowned published papers on The Expectation Maximization Algorithm, which can be useful for you to have more grip on EM concepts:
 * <B>Tutorial Videos </B>
    * Application of Expectation Maximization :[Image Reconstruction](http://spjaiswal.student.ust.hk/image_reconstruction.html)
    * [Gaussian Mixture Models & EM Algorithm](https://www.youtube.com/watch?v=qMTuMa86NzU)
