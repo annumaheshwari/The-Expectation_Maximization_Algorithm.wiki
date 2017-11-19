@@ -1,5 +1,4 @@
 ### Following are the sample examples of Expectation Maximization Algorithm
-* [Live Example of EM Algorithm]()
 * [Numerical Example of EM Algorithm](https://www.youtube.com/watch?v=7e65vXZEv5Q)
 * Examples in Various Codes
   * [Python Example 1](https://github.com/mcdickenson/em-gaussian)
