@@ -17,4 +17,16 @@ Figure 1 shows an overview of Expectation Maximization (EM) algorithm. After ini
 Q(θ,θ^0 )=LF[logP(X,Z|θ)|X,θ^0  ]=∫▒logP(X,Z|θ)P(Z|X,θ^0 )  dZ       (5)
 
 The Expectation maximization algorithm find the MLE (Maximum Likelihood Estimation) by iteratively applying these two steps:
-1. <B>Expectation Step(E-step):</B> 	this step calculates the expected value of the log likelihood function with respect to the conditional distribution of Z given X under the current estimation of parameters θ<sup>(t)</sup>:
+1. <B>Expectation Step(E-step):</B> This step calculates the expected value of the log likelihood function with respect to the conditional distribution of Z given X under the current estimation of parameters θ<sup>(t)</sup>:
+
+     Q(θ|θ^((t)) )=E_(Z|X,θ^t ) [logLF(θ;X,Z)]                                                      (6)
+
+2. <B>Maximization Step(M-Step):</B> This step uses the data from the expectation step. This step finds the parameters that maximize the quantity calculated in E-Step:
+
+θ^(t+1)=arg⁡〖  max┬θ⁡〖Q(θ|θ^t )              (7)〗 〗        
+
+where “argmax” means “the value that maximizes the function”. The models to which expectation maximization algorithm is applied, use Z as a missing variable having membership within one of the following set of groups:
+* The observed data points X may be discrete (countable or finite set) or continuous (uncountable or infinite set). A vector is associated with each of data point.
+* The missing values (aka latent variables) Z are discrete, generated from fixed number of values and one latent variable is associated with one observed unit.
+* The parameters are continuous, can be of two types: Parameters that are associated with all the data points, and those associated with a specific value of a missing variable.
+ 
