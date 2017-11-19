@@ -23,7 +23,7 @@ The Expectation maximization algorithm find the MLE (Maximum Likelihood Estimati
 
 2. <B>Maximization Step(M-Step):</B> This step uses the data from the expectation step. This step finds the parameters that maximize the quantity calculated in E-Step:
 
-θ^(t+1)=arg⁡〖  max┬θ⁡〖Q(θ|θ^t )              (7)〗 〗        
+> ### θ<sup>(t+1)</sup>=argmax<sub>θ</sub>Q(θ|θ<sup>t</sup>)                                     .............(7)        
 
 where “argmax” means “the value that maximizes the function”. The models to which expectation maximization algorithm is applied, use Z as a missing variable having membership within one of the following set of groups:
 * The observed data points X may be discrete (countable or finite set) or continuous (uncountable or infinite set). A vector is associated with each of data point.
