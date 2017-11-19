@@ -1,4 +1,5 @@
 ## [MY You Tube Channel](https://www.youtube.com/watch?v=dagriATlWt0)
+Here I am providing you all other related videos on The Expectation Maximization Algorithm, which can be useful for you to have more grip on EM concepts:
 * Tutorial Videos 
    * [How Expectation Maximization Algorithm Works?](https://www.youtube.com/watch?v=REypj2sy_5U)
    * [Expectation Maximization 1-Dimensional Example](https://www.youtube.com/watch?v=iQoXFmbXRJA)
