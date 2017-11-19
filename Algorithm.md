@@ -9,3 +9,12 @@ LF(θ;X)=P(X|θ)=∫▒〖P(X,Z|θ)dZ                                   (4)〗
 Finding a maximum or minimum likelihood solution requires taking the derivatives of the likelihood function with respect to all the unknown values, the parameters and simultaneously solving the resulting equations. This is generally impossible in statistical models with missing variables. Instead, the result is typically a set of interlocking equations in which the solution to the parameters requires the values of the missing variables and vice versa, but substituting one set of equations into the other produces an unsolvable equation. 
 
 ![Flowchart of Expectation Maximization Algorithm](https://github.com/annumaheshwari/The-Expectation_Maximization_Algorithm/blob/master/Source/flowchart_EM.PNG)
+
+Figure 1 : A flowchart for EM algorithm[2]
+
+Figure 1 shows an overview of Expectation Maximization (EM) algorithm. After initialization, the E-step and M-step are alternates until the parameter estimation has converged (no more change in the estimate) [2]. The EM algorithm repeats an iterative process that is guaranteed to increase the likelihood of the parameter at each iteration, and that converges to a local maximum of the likelihood function. Let θ<sup>0</sup> denote the current value of the parameter θ. The EM update rule θ<sup>0</sup> replaces by  θ<sup>1</sup>, the value of θ that maximizes the following quantity.
+
+Q(θ,θ^0 )=LF[logP(X,Z|θ)|X,θ^0  ]=∫▒logP(X,Z|θ)P(Z|X,θ^0 )  dZ       (5)
+
+The Expectation maximization algorithm find the MLE (Maximum Likelihood Estimation) by iteratively applying these two steps:
+1. <B>Expectation Step(E-step):</B> 	this step calculates the expected value of the log likelihood function with respect to the conditional distribution of Z given X under the current estimation of parameters θ<sup>(t)</sup>:
