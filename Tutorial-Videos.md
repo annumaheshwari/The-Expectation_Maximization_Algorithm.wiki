@@ -16,3 +16,5 @@ Here I am providing you all other related videos on The Expectation Maximization
    * [Paper 3](http://ieeexplore.ieee.org/abstract/document/1303689/)
    * [Paper 4](http://ieeexplore.ieee.org/abstract/document/906424/)
    * [Paper 5](http://ieeexplore.ieee.org/abstract/document/5483238/)
+
+The interested readers are encouraged to examine the references for more details.
