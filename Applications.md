@@ -14,4 +14,4 @@ Since the seminal work done by several different researchers Arthur Dempster, Na
 * Pattern recognition and neural network training [13]
 * Many other signal processing and engineering applications include: spectroscopy [14], signal and sequence detection, time delay estimation[15] etc.
 * EM algorithm also related in information theory applications to compute channel capacity and the rate distortion functions [17]
-* Image modelling, reconstruction and processing [20]![Image_reconstruction](http://spjaiswal.student.ust.hk/image_reconstruction.html)
+* Image modelling, reconstruction and processing [20][Image_reconstruction](http://spjaiswal.student.ust.hk/image_reconstruction.html)
