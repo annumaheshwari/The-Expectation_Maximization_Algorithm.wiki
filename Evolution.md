@@ -1,3 +1,9 @@
+## <B>History </B>
+
+The EM algorithm was discovered and employed independently by several different researchers until Dempster [1] brought their ideas together, proved convergence and coined the term “Expectation Maximization Algorithm”.
+
+## <B> Gensis of EM Algorithm</B>
+
 In the domain of signal processing, a very common task is to estimate the parameters of the probability distribution function. One of the most frequently occurred estimation problem is the estimation of the mean of a signal in noise. There may also be data dropouts or clustering is such a way that he number of underlying data points is unknown or truncated [2]. The Expectation maximization algorithm is the solution to these kinds of problems because it produces maximum likelihood estimates of the parameters when a many-to-one mapping exists from an underlying distribution to the distribution that governs the observation. The expectation maximization algorithm describes an iterative method that maximizes an expected value at each iteration [6]. The previous state-of-the-art-works of traditional algorithms and applications have used sequence analysis and model-based clustering for data points. one of the loopholes of previous algorithms is discussed below:
 
 <B>Problem Statement:</B> Assume that we observe data X, from a probability distribution which can be defined as follows:
