@@ -1,1 +1,1 @@
-history of EM Algorithm
+The EM algorithm was discovered and employed independently by several different researchers until Dempster [1] brought their ideas together, proved convergence and coined the term “Expectation Maximization Algorithm”.
